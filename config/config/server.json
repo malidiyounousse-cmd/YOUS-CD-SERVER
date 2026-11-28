@@ -1,0 +1,34 @@
+
+{
+  "project": {
+    "name": "YOUS CD SERVER",
+    "community": "XILIOS CD",
+    "version": "0.1.0",
+    "status": "prototype"
+  },
+  "server": {
+    "name": "YOUS CD",
+    "region": "REUNION",
+    "private_matches": true,
+    "max_players": 100
+  },
+  "game_modes": {
+    "solo": true,
+    "duo": true,
+    "squad": true
+  },
+  "administration": {
+    "admins": true,
+    "player_management": true,
+    "ban_system": true
+  },
+  "customization": {
+    "custom_weapons": "planned",
+    "custom_maps": "planned",
+    "custom_rules": true
+  },
+  "tournaments": {
+    "enabled": true,
+    "name": "YOUS TOURNAMENTS"
+  }
+}
