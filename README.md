@@ -23,7 +23,7 @@ Notre objectif est de développer une infrastructure communautaire autour de Cre
 - Règles de jeu personnalisées
 
 ## 🏆 TOURNOIS
-- Tournois XILIOS
+- Tournois YOUS
 - Classements
 - Matchs compétitifs
 
