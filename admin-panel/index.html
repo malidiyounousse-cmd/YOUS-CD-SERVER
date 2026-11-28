@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YOUS CD SERVER</title>
+<style>
+body {
+  margin: 0;
+  background: #100b18;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+header {
+  background: #241238;
+  padding: 25px;
+  border-bottom: 3px solid #a855f7;
+}
+h1 { color: #c084fc; }
+main { padding: 20px; }
+.panel {
+  background: #21152e;
+  border: 1px solid #7134a5;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 450px;
+}
+button {
+  background: #9333ea;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  padding: 12px 18px;
+  margin: 5px;
+  font-size: 16px;
+}
+button:active { background: #6b21a8; }
+#status { color: #c084fc; }
+</style>
+</head>
+<body>
+<header>
+  <h1>💜 YOUS CD SERVER</h1>
+  <p>Administration communautaire</p>
+</header>
+<main>
+  <div class="panel">
+    <h2>🎮 Modes de jeu</h2>
+    <button onclick="mode('Solo')">Solo</button>
+    <button onclick="mode('Duo')">Duo</button>
+    <button onclick="mode('Squad')">Squad</button>
+    <p id="status">Mode sélectionné : aucun</p>
+  </div>
+  <div class="panel">
+    <h2>🛡️ Administration</h2>
+    <p>Gestion des joueurs : à développer</p>
+    <p>Bannissements : à développer</p>
+  </div>
+  <div class="panel">
+    <h2>🏆 YOUS TOURNAMENTS</h2>
+    <p>Tournois et classements : à développer</p>
+  </div>
+  <div class="panel">
+    <h2>⚙️ Performance</h2>
+    <p>Objectif : jusqu'à 120 FPS selon le client et l'appareil.</p>
+  </div>
+</main>
+<script>
+function mode(value) {
+  document.getElementById("status").textContent =
+    "Mode sélectionné : " + value;
+}
+</script>
+</body>
+</html>
