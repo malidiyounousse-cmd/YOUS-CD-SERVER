@@ -40,4 +40,4 @@ La compatibilité avec le client original reste à étudier.
 ---
 
 **Projet : YOUS CD SERVER**
-**Communauté : XILIOS CD**
+**Communauté : YOUS CD**
